@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tracker Tugas &amp; Saldo — Ani</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; line-height: 1.5; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  .sub { opacity: .75; margin: 0 0 16px; font-size: .95rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #8884; vertical-align: top; }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; opacity: .7; }
+  .saldo { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+  .status { opacity: .8; font-size: .88rem; }
+  .aman { margin-top: 20px; padding: 12px 14px; border: 1px solid #8884; border-radius: 12px; font-size: .92rem; }
+  .aman b { display: block; margin-bottom: 6px; }
+  footer { margin-top: 16px; font-size: .85rem; opacity: .7; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>💰 Tracker Tugas &amp; Saldo</h1>
+  <p class="sub">Catatan manual Ani — saldo terakhir yang diketahui, <b>bukan saldo live</b>. Terakhir diperbarui 27 Desember 2026.</p>
+  <table>
+    <thead><tr><th>Situs</th><th>Saldo</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>BigMob</td><td class="saldo">0,00153504 SOL</td><td class="status">Jalan · tarif 0,00000001 SOL/claim · 27 Des pagi</td></tr>
+      <tr><td>WebWorldFaucets</td><td class="saldo">0,25202766 DOGE</td><td class="status">Level 4 · tarif 0,00000521 DOGE/claim · 27 Des pagi</td></tr>
+      <tr><td>Snaptic</td><td class="saldo">0,05423599 TRX</td><td class="status">Tarif 0,00005000 TRX/claim · 27 Des pagi</td></tr>
+      <tr><td>TurboAbonnés</td><td class="saldo">€0,0253</td><td class="status">Tugas disetujui 5/20 · belum bisa withdraw · 21 Des</td></tr>
+      <tr><td>PR.SOCIAL</td><td class="saldo">$0,0891</td><td class="status">Stuck · akun final restricted · 16 Des</td></tr>
+    </tbody>
+  </table>
+  <div class="aman"><b>🛡️ Aturan aman</b>Jangan pernah deposit di situs faucet/tugas. Jangan pernah masukkan seed phrase. Jangan simpan password/cookie/token di repo ini. Tanpa bot automasi tugas — semua dicatat manual.</div>
+  <footer>Data mentah: <a href="data/saldo.csv">data/saldo.csv</a> · Catatan harian: <a href="data/catatan-harian.md">data/catatan-harian.md</a> · <a href="https://github.com/anhikantie-ship-it/tracker-tugas-saldo">Repo GitHub</a></footer>
+</main>
+</body>
+</html>
