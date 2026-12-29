@@ -14,6 +14,13 @@ Salin blok template di bawah untuk tiap hari baru. Yang terbaru taruh paling ata
 
 ---
 
+## 2026-12-29
+- BigMob: saldo terakhir terlihat 0,00155989 SOL (06.47 WIB, tarif 0,00000001 SOL/claim)
+- WebWorldFaucets: saldo 0,25689136 DOGE, level 5, tarif 0,00000526 DOGE/claim, rate-limited
+- Snaptic: saldo 0,05548599 TRX, rate-limited
+- TurboAbonnés: €0,0253, tugas disetujui 5/20 (catatan 21 Des, tidak ada data baru)
+- Catatan: PR.SOCIAL $0,0891 stuck final restricted — tidak dikejar lagi.
+
 ## 2026-12-28
 - BigMob: saldo terakhir terlihat 0,00154538 SOL (04.36 WIB, tarif 0,00000001 SOL/claim)
 - WebWorldFaucets: saldo 0,25436631 DOGE, level 4, tarif 0,00000521 DOGE/claim, rate-limited
